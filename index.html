@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Snooker Scoreboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="table-bg">
+
+  <div class="scoreboard">
+
+    <!-- TOP BAR -->
+    <div class="top-bar">
+
+      <!-- PLAYER 1 -->
+      <div class="player left-player">
+
+        <input
+          type="text"
+          id="player1Name"
+          value="Player 1"
+        >
+
+        <div class="small-score" id="player1Frames">
+          0
+        </div>
+
+      </div>
+
+      <!-- CENTER -->
+      <div class="center-score">
+
+        <div class="main-frame">
+          (5)
+        </div>
+
+      </div>
+
+      <!-- PLAYER 2 -->
+      <div class="player right-player">
+
+        <div class="small-score" id="player2Frames">
+          0
+        </div>
+
+        <input
+          type="text"
+          id="player2Name"
+          value="Player 2"
+        >
+
+      </div>
+
+    </div>
+
+    <!-- BOTTOM SCORES -->
+    <div class="bottom-section">
+
+      <!-- LEFT -->
+      <div class="score-side">
+
+        <h3>BREAK</h3>
+
+        <div class="big-number" id="player1Break">
+          0
+        </div>
+
+        <h3>POINTS</h3>
+
+        <div class="big-number" id="player1Points">
+          0
+        </div>
+
+      </div>
+
+      <!-- CENTER -->
+      <div class="match-info">
+
+        <div class="turn">
+          TURN
+        </div>
+
+        <div id="turnPlayer">
+          Player 1
+        </div>
+
+      </div>
+
+      <!-- RIGHT -->
+      <div class="score-side">
+
+        <h3>BREAK</h3>
+
+        <div class="big-number" id="player2Break">
+          0
+        </div>
+
+        <h3>POINTS</h3>
+
+        <div class="big-number" id="player2Points">
+          0
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+  <!-- BALL BUTTONS -->
+  <div class="balls">
+
+    <button class="red" onclick="addPoints(1)">
+      RED +1
+    </button>
+
+    <button class="yellow" onclick="addPoints(2)">
+      YELLOW +2
+    </button>
+
+    <button class="green" onclick="addPoints(3)">
+      GREEN +3
+    </button>
+
+    <button class="brown" onclick="addPoints(4)">
+      BROWN +4
+    </button>
+
+    <button class="blue" onclick="addPoints(5)">
+      BLUE +5
+    </button>
+
+    <button class="pink" onclick="addPoints(6)">
+      PINK +6
+    </button>
+
+    <button class="black" onclick="addPoints(7)">
+      BLACK +7
+    </button>
+
+  </div>
+
+  <!-- CONTROLS -->
+  <div class="controls">
+
+    <button onclick="switchPlayer()">
+      Switch Player
+    </button>
+
+    <button onclick="addFrame()">
+      Add Frame
+    </button>
+
+    <button onclick="undoPoints()">
+      Undo
+    </button>
+
+    <button onclick="resetGame()">
+      Reset
+    </button>
+
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
